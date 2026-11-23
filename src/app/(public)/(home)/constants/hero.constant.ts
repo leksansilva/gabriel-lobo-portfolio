@@ -12,4 +12,10 @@ export const heroContent = {
     { icon: MessageCircle, label: 'Suporte pelo WhatsApp entre consultas' },
     { icon: Video, label: 'Presencial ou online, você escolhe' },
   ],
+  image: {
+    src: '/images/consultorio-quadrado.jpg',
+    alt: 'Gabriel Lôbo trabalhando no notebook em seu consultório',
+    width: 760,
+    height: 760,
+  },
 } as const;

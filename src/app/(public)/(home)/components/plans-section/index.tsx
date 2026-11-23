@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import { Check } from 'lucide-react';
 import { Reveal, SectionHeading } from '@/app/(common)/components';
-import { whatsappLink } from '@/app/(common)/constants';
+import { siteConfig, whatsappGreeting } from '@/app/(common)/constants';
+import { buildWhatsAppLink } from '@/app/(common)/utils';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
@@ -18,53 +19,35 @@ const PlansSection = () => (
           description={plansContent.description}
         />
       </Reveal>
-      <div className="mt-12 grid gap-6 lg:grid-cols-3">
+      <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
         {plansContent.items.map((plan, index) => (
-          <Reveal key={plan.name} delay={index * 0.1} className="h-full">
+          <Reveal key={plan.name} delay={index * 0.08} className="h-full">
             <article
               className={cn(
-                'bg-card flex h-full flex-col gap-6 rounded-3xl border p-8',
+                'bg-card flex h-full flex-col gap-6 rounded-3xl border p-7',
                 plan.isHighlighted &&
                   'bg-forest text-ivory border-forest shadow-xl'
               )}
             >
-              <div className="flex items-start justify-between gap-4">
-                <div className="flex flex-col gap-1">
-                  <h3
-                    className={cn(
-                      'text-3xl',
-                      plan.isHighlighted ? 'text-ivory' : 'text-forest'
-                    )}
-                  >
-                    {plan.name}
-                  </h3>
-                  <p
-                    className={cn(
-                      'text-sm',
-                      plan.isHighlighted ? 'text-gold' : 'text-bronze'
-                    )}
-                  >
-                    {plan.consultations} · {plan.duration}
-                  </p>
-                </div>
+              <div className="flex items-start justify-between gap-3">
+                <h3
+                  className={cn(
+                    'text-3xl',
+                    plan.isHighlighted ? 'text-ivory' : 'text-forest'
+                  )}
+                >
+                  {plan.name}
+                </h3>
                 {plan.isHighlighted ? (
-                  <Badge className="bg-gold text-charcoal">
+                  <Badge className="bg-gold text-charcoal shrink-0">
                     Mais escolhido
                   </Badge>
                 ) : null}
               </div>
-              <p
-                className={cn(
-                  'text-pretty',
-                  plan.isHighlighted ? 'text-ivory/80' : 'text-muted-foreground'
-                )}
-              >
-                {plan.description}
-              </p>
               <ul className="flex flex-1 flex-col gap-3 text-sm">
                 {plan.features.map((feature) => (
-                  <li key={feature} className="flex items-center gap-3">
-                    <Check className="text-gold size-4 shrink-0" />
+                  <li key={feature} className="flex items-start gap-3">
+                    <Check className="text-gold mt-0.5 size-4 shrink-0" />
                     {feature}
                   </li>
                 ))}
@@ -79,9 +62,13 @@ const PlansSection = () => (
                 )}
               >
                 <Link
-                  href={whatsappLink}
+                  href={buildWhatsAppLink(
+                    siteConfig.whatsappNumber,
+                    `${whatsappGreeting} Fiquei interessado no plano ${plan.name}.`
+                  )}
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-testid={`plan-action-${plan.name.toLowerCase()}`}
                 >
                   {plansContent.action.label}
                 </Link>

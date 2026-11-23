@@ -26,9 +26,9 @@ export const stepsContent = {
     },
   ],
   image: {
-    src: '/images/consultorio-1.jpg',
+    src: '/images/consultorio-atendimento.jpg',
     alt: 'Gabriel Lôbo atendendo no consultório, de jaleco, em frente ao notebook',
-    width: 1466,
-    height: 1360,
+    width: 1250,
+    height: 1000,
   },
 } as const;

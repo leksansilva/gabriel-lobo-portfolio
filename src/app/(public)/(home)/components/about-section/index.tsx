@@ -51,7 +51,8 @@ const AboutSection = () => (
       </Reveal>
       <Reveal delay={0.2}>
         <p className="text-bronze text-sm tracking-[0.2em] uppercase">
-          {siteConfig.profession} · {siteConfig.registrationNumber}
+          {siteConfig.profession} · {siteConfig.registrationNumber} ·{' '}
+          {siteConfig.specialtyRegistration}
         </p>
       </Reveal>
     </div>

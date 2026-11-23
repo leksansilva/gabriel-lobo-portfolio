@@ -7,7 +7,6 @@ import {
   PillarsSection,
   PlansSection,
   ScheduleSection,
-  TestimonialsSection,
 } from './components';
 
 const HomePage = () => (
@@ -18,7 +17,6 @@ const HomePage = () => (
     <HowItWorksSection />
     <PlansSection />
     <AboutSection />
-    <TestimonialsSection />
     <FaqSection />
     <ScheduleSection />
   </>

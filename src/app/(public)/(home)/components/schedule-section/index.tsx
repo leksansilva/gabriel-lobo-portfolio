@@ -1,12 +1,15 @@
 import Image from 'next/image';
+import Link from 'next/link';
+import { ArrowRight } from 'lucide-react';
 import { Reveal, SectionHeading } from '@/app/(common)/components';
+import { whatsappLink } from '@/app/(common)/constants';
+import { Button } from '@/components/ui/button';
 import { scheduleContent } from '../../constants';
-import ScheduleForm from '../schedule-form';
 
 const ScheduleSection = () => (
   <section id="agendamento" className="bg-secondary/60">
     <div className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-12 px-4 py-16 md:px-6 md:py-24 lg:grid-cols-2 lg:gap-16">
-      <div className="flex flex-col gap-8">
+      <div className="flex flex-col items-start gap-8">
         <Reveal>
           <SectionHeading
             eyebrow={scheduleContent.eyebrow}
@@ -15,7 +18,17 @@ const ScheduleSection = () => (
           />
         </Reveal>
         <Reveal delay={0.1}>
-          <ScheduleForm />
+          <Button
+            asChild
+            size="lg"
+            className="h-12 rounded-full px-7 text-base"
+            data-testid="schedule-action"
+          >
+            <Link href={whatsappLink} target="_blank" rel="noopener noreferrer">
+              {scheduleContent.action.label}
+              <ArrowRight data-icon="inline-end" />
+            </Link>
+          </Button>
         </Reveal>
       </div>
 

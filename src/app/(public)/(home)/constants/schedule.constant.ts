@@ -1,13 +1,13 @@
 export const scheduleContent = {
   eyebrow: 'Agendamento',
-  title: 'Pronto para dar o primeiro passo?',
+  title: 'Pronto para iniciar sua transformação?',
   description:
-    'Preencha os dados abaixo e a conversa já começa no WhatsApp com a sua mensagem pronta. Em menos de um minuto.',
-  submitLabel: 'Agendar pelo WhatsApp',
+    'Agende uma consulta agora mesmo e inicie essa jornada com suporte profissional e estratégias validadas que se alinham à sua realidade de vida.',
+  action: { label: 'Agendar pelo WhatsApp' },
   image: {
-    src: '/images/consultorio-2.jpg',
-    alt: 'Gabriel Lôbo trabalhando no notebook em seu consultório',
-    width: 1488,
-    height: 1390,
+    src: '/images/whatsapp-conversa.png',
+    alt: 'Conversa no WhatsApp com o Nutricionista Gabriel Lôbo iniciando o agendamento de uma consulta',
+    width: 1170,
+    height: 1032,
   },
 } as const;

@@ -6,13 +6,14 @@ export const navigationLinks = [
   { label: 'Como funciona', href: '/#como-funciona' },
   { label: 'Planos', href: '/#planos' },
   { label: 'Sobre', href: '/#sobre' },
-  { label: 'Depoimentos', href: '/#depoimentos' },
   { label: 'Dúvidas', href: '/#duvidas' },
 ] as const satisfies readonly NavigationLink[];
 
+export const whatsappGreeting = 'Olá, Gabriel! Quero agendar uma consulta.';
+
 export const whatsappLink = buildWhatsAppLink(
   siteConfig.whatsappNumber,
-  'Olá, Gabriel! Quero agendar uma consulta.'
+  whatsappGreeting
 );
 
 export const socialLinks = {
