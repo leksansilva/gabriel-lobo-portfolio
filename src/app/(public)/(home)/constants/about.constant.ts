@@ -12,9 +12,9 @@ export const aboutContent = {
     'Nutrição esportiva',
   ],
   image: {
-    src: '/images/retrato.jpg',
-    alt: 'Retrato de Gabriel Lôbo sorrindo, de camisa rosa e braços cruzados',
+    src: '/images/jaleco.jpg',
+    alt: 'Gabriel Lôbo, nutricionista, de jaleco e braços cruzados, sorrindo no consultório',
     width: 1200,
-    height: 1600,
+    height: 1000,
   },
 } as const;

@@ -12,10 +12,4 @@ export const heroContent = {
     { icon: MessageCircle, label: 'Suporte pelo WhatsApp entre consultas' },
     { icon: Video, label: 'Presencial ou online, você escolhe' },
   ],
-  image: {
-    src: '/images/jaleco.jpg',
-    alt: 'Gabriel Lôbo, nutricionista, de jaleco e braços cruzados, sorrindo no consultório',
-    width: 1200,
-    height: 1600,
-  },
 } as const;

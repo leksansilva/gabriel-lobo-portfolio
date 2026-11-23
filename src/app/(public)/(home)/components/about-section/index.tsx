@@ -17,7 +17,7 @@ const AboutSection = () => (
         width={aboutContent.image.width}
         height={aboutContent.image.height}
         sizes="(min-width: 1024px) 480px, 90vw"
-        className="relative aspect-[3/4] w-full rounded-[2rem] object-cover object-top shadow-lg"
+        className="relative aspect-[6/5] w-full rounded-[2rem] object-cover object-top shadow-lg"
       />
     </Reveal>
 
