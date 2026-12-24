@@ -13,9 +13,9 @@ export const aboutContent = {
     'Envelhecimento saudável',
   ],
   image: {
-    src: '/images/jaleco-busto.jpg',
-    alt: 'Gabriel Lôbo, nutricionista, de jaleco e braços cruzados, sorrindo no consultório',
-    width: 1200,
-    height: 1000,
+    src: '/images/consultorio-quadrado.jpg',
+    alt: 'Gabriel Lôbo trabalhando no notebook em seu consultório',
+    width: 760,
+    height: 760,
   },
 } as const;

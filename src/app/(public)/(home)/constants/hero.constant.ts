@@ -13,9 +13,9 @@ export const heroContent = {
     { icon: Video, label: 'Presencial ou online, você escolhe' },
   ],
   image: {
-    src: '/images/consultorio-quadrado.jpg',
-    alt: 'Gabriel Lôbo trabalhando no notebook em seu consultório',
-    width: 760,
-    height: 760,
+    src: '/images/jaleco-busto.jpg',
+    alt: 'Gabriel Lôbo, nutricionista, de jaleco e braços cruzados, sorrindo no consultório',
+    width: 1200,
+    height: 1000,
   },
 } as const;
