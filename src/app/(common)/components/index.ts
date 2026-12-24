@@ -7,3 +7,4 @@ export { default as Reveal } from './reveal';
 export { default as SectionHeading } from './section-heading';
 export { default as WhatsAppButton } from './whatsapp-button';
 export { default as WhatsAppIcon } from './whatsapp-icon';
+export { default as GoogleAds } from './google-ads';

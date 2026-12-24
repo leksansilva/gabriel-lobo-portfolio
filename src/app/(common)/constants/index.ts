@@ -5,3 +5,4 @@ export {
   whatsappGreeting,
   whatsappLink,
 } from './common-links.constant';
+export { googleAdsConfig } from './google-ads.constant';

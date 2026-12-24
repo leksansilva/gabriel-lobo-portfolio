@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { Cormorant_Garamond, Jost } from 'next/font/google';
-import { Providers } from './(common)/components';
+import { GoogleAds, Providers } from './(common)/components';
 import { siteConfig } from './(common)/constants';
 import './globals.css';
 
@@ -50,6 +50,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
     >
       <body className="flex min-h-full flex-col">
         <Providers>{children}</Providers>
+        {process.env.NODE_ENV === 'production' && <GoogleAds />}
       </body>
     </html>
   );
