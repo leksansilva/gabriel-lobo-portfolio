@@ -6,3 +6,4 @@ export { default as BrandLogo, BrandSymbol } from './brand-logo';
 export { default as Reveal } from './reveal';
 export { default as SectionHeading } from './section-heading';
 export { default as WhatsAppButton } from './whatsapp-button';
+export { default as WhatsAppIcon } from './whatsapp-icon';
